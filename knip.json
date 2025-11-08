@@ -1,0 +1,56 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "workspaces": {
+    "apps/*": {
+      "entry": [
+        "src/index.ts",
+        "app/**/*.ts",
+        "app/**/*.tsx",
+        "pages/**/*.ts",
+        "pages/**/*.tsx"
+      ],
+      "project": "**/*.{ts,tsx,js,jsx}",
+      "ignore": [
+        "**/*.d.ts",
+        "**/*.test.{ts,tsx}",
+        "**/*.spec.{ts,tsx}",
+        "**/_*.{ts,tsx}",
+        "**/node_modules"
+      ]
+    },
+    "packages/*": {
+      "entry": ["src/index.ts", "src/index.tsx", "index.ts", "index.tsx"],
+      "project": "**/*.{ts,tsx,js,jsx}",
+      "ignore": [
+        "**/*.d.ts",
+        "**/*.test.{ts,tsx}",
+        "**/*.spec.{ts,tsx}",
+        "**/node_modules",
+        "**/design-system/components/ui/**",
+        "**/design-system/lib/**",
+        "**/design-system/hooks/**"
+      ]
+    }
+  },
+  "ignoreDependencies": [
+    "@turbo/gen",
+    "typescript",
+    "@biomejs/biome",
+    "ultracite",
+    "tailwindcss",
+    "@types/*",
+    "tsx"
+  ],
+  "ignoreBinaries": ["stripe"],
+  "ignoreExportsUsedInFile": true,
+  "rules": {
+    "classMembers": "error",
+    "dependencies": "error",
+    "exports": "error",
+    "files": "error",
+    "nsExports": "error",
+    "nsTypes": "error",
+    "types": "error",
+    "duplicates": "error"
+  }
+}

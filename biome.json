@@ -1,0 +1,40 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.3.4/schema.json",
+  "extends": ["ultracite"],
+  "javascript": {
+    "globals": []
+  },
+  "files": {
+    "includes": [
+      "**",
+      "!**/packages/design-system/components/ui",
+      "!**/packages/design-system/lib",
+      "!**/packages/design-system/hooks",
+      "!**/packages/design-system/styles/globals.css",
+      "!**/apps/docs/**/*.json",
+      "!**/apps/email/.react-email"
+    ]
+  },
+  "linter": {
+    "rules": {
+      "complexity": {
+        "noExcessiveCognitiveComplexity": "off"
+      },
+      "style": {
+        "noParameterAssign": "error",
+        "useAsConstAssertion": "error",
+        "useDefaultParameterLast": "error",
+        "useEnumInitializers": "error",
+        "useSelfClosingElements": "error",
+        "useSingleVarDeclarator": "error",
+        "noUnusedTemplateLiteral": "error",
+        "useNumberNamespace": "error",
+        "noInferrableTypes": "error",
+        "noUselessElse": "error"
+      },
+      "a11y": {
+        "noStaticElementInteractions": "off"
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+
+> app@ dev /Users/sadikekinozbay/Documents/beypazari/apps/app
+> next dev -p 3000 --turbopack
+
+   [1m[38;2;173;127;168m▲ Next.js 16.0.1[39m[22m (Turbopack)
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.114.168:3000
+   - Environments: .env.local, .env
+
+ [32m[1m✓[22m[39m Starting...
+ [32m[1m✓[22m[39m Ready in 514ms
+ GET / [32m200[39m in 2.3s[2m (compile: 2.0s, render: 220ms)[22m
+ GET / [32m200[39m in 96ms[2m (compile: 1803µs, render: 94ms)[22m
+ [32m[1m✓[22m[39m Compiled in 84ms
+ [32m[1m✓[22m[39m Compiled in 137ms
+ [32m[1m✓[22m[39m Compiled in 94ms
+Several Konva instances detected. It is not recommended to use multiple Konva instances in the same environment.
+ GET / [32m200[39m in 222ms[2m (compile: 70ms, render: 153ms)[22m
+ [32m[1m✓[22m[39m Compiled in 67ms
+ [32m[1m✓[22m[39m Compiled in 52ms
+ [32m[1m✓[22m[39m Compiled in 82ms
+ [32m[1m✓[22m[39m Compiled in 31ms
+ [32m[1m✓[22m[39m Compiled in 41ms
+ [32m[1m✓[22m[39m Compiled in 398ms
+ GET / [32m200[39m in 167ms[2m (compile: 117ms, render: 51ms)[22m
+ [32m[1m✓[22m[39m Compiled in 38ms
+ [32m[1m✓[22m[39m Compiled in 78ms
+ [32m[1m✓[22m[39m Compiled in 64ms
+ [33m[1m⚠[22m[39m Fast Refresh had to perform a full reload due to a runtime error.
+ [32m[1m✓[22m[39m Compiled in 41ms
+Several Konva instances detected. It is not recommended to use multiple Konva instances in the same environment.
+ GET / [32m200[39m in 329ms[2m (compile: 91ms, render: 238ms)[22m
+ [32m[1m✓[22m[39m Compiled in 60ms
+ [32m[1m✓[22m[39m Compiled in 45ms
+ [32m[1m✓[22m[39m Compiled in 91ms
+ [32m[1m✓[22m[39m Compiled in 34ms
+ [32m[1m✓[22m[39m Compiled in 37ms
+ [32m[1m✓[22m[39m Compiled in 53ms
+ [32m[1m✓[22m[39m Compiled in 32ms
+Several Konva instances detected. It is not recommended to use multiple Konva instances in the same environment.
+ GET / [32m200[39m in 338ms[2m (compile: 66ms, render: 271ms)[22m
+ [32m[1m✓[22m[39m Compiled in 82ms
+ [33m[1m⚠[22m[39m Fast Refresh had to perform a full reload due to a runtime error.
+ [32m[1m✓[22m[39m Compiled in 66ms
+Several Konva instances detected. It is not recommended to use multiple Konva instances in the same environment.
+ GET / [32m200[39m in 373ms[2m (compile: 121ms, render: 252ms)[22m
+ [32m[1m✓[22m[39m Compiled in 32ms
+ [32m[1m✓[22m[39m Compiled in 70ms
+ [32m[1m✓[22m[39m Compiled in 34ms
+ [32m[1m✓[22m[39m Compiled in 133ms
+ [33m[1m⚠[22m[39m Fast Refresh had to perform a full reload due to a runtime error.
+ [32m[1m✓[22m[39m Compiled in 59ms
+Several Konva instances detected. It is not recommended to use multiple Konva instances in the same environment.
+ [31m[1m⨯[22m[39m TypeError: Cannot read properties of undefined (reading 'length')
+    at LayersPanel (app/components/editor/LayersPanel.tsx:417:32)
+[0m [90m 415 |[39m               [33m<[39m[33mp[39m className[33m=[39m[32m"text-xs text-gray-500 mt-1"[39m[33m>[39m{state[33m.[39mlayers[33m.[39mlength} layer{state[33m.[39mlayers[33m.[39mlength [33m!==[39m [35m1[39m [33m?[39m [32m's'[39m [33m:[39m [32m''[39m}[33m<[39m[33m/[39m[33mp[39m[33m>[39m
+ [90m 416 |[39m             [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+[31m[1m>[22m[39m[90m 417 |[39m             {selectedForFusion[33m.[39mlength [33m>[39m [35m0[39m [33m&&[39m (
+ [90m     |[39m                                [31m[1m^[22m[39m
+ [90m 418 |[39m               [33m<[39m[33mdiv[39m className[33m=[39m[32m"text-xs bg-purple-100 text-purple-700 px-2 py-1 rounded-full"[39m[33m>[39m
+ [90m 419 |[39m                 {selectedForFusion[33m.[39mlength} selected [36mfor[39m fusion
+ [90m 420 |[39m               [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m[0m {
+  digest: [32m'2736662854'[39m
+}
+ GET / [31m500[39m in 448ms[2m (compile: 65ms, render: 383ms)[22m
+ [33m[1m⚠[22m[39m Fast Refresh had to perform a full reload due to a runtime error.
+ [31m[1m⨯[22m[39m TypeError: Cannot read properties of undefined (reading 'length')
+    at LayersPanel (app/components/editor/LayersPanel.tsx:417:32)
+[0m [90m 415 |[39m               [33m<[39m[33mp[39m className[33m=[39m[32m"text-xs text-gray-500 mt-1"[39m[33m>[39m{state[33m.[39mlayers[33m.[39mlength} layer{state[33m.[39mlayers[33m.[39mlength [33m!==[39m [35m1[39m [33m?[39m [32m's'[39m [33m:[39m [32m''[39m}[33m<[39m[33m/[39m[33mp[39m[33m>[39m
+ [90m 416 |[39m             [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+[31m[1m>[22m[39m[90m 417 |[39m             {selectedForFusion[33m.[39mlength [33m>[39m [35m0[39m [33m&&[39m (
+ [90m     |[39m                                [31m[1m^[22m[39m
+ [90m 418 |[39m               [33m<[39m[33mdiv[39m className[33m=[39m[32m"text-xs bg-purple-100 text-purple-700 px-2 py-1 rounded-full"[39m[33m>[39m
+ [90m 419 |[39m                 {selectedForFusion[33m.[39mlength} selected [36mfor[39m fusion
+ [90m 420 |[39m               [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m[0m {
+  digest: [32m'2736662854'[39m
+}
+ [32m[1m✓[22m[39m Compiled in 59ms
+ GET / [31m500[39m in 53ms[2m (compile: 6ms, render: 47ms)[22m
+ [33m[1m⚠[22m[39m Fast Refresh had to perform a full reload due to a runtime error.
+ [31m[1m⨯[22m[39m TypeError: Cannot read properties of undefined (reading 'length')
+    at LayersPanel (app/components/editor/LayersPanel.tsx:417:32)
+[0m [90m 415 |[39m               [33m<[39m[33mp[39m className[33m=[39m[32m"text-xs text-gray-500 mt-1"[39m[33m>[39m{state[33m.[39mlayers[33m.[39mlength} layer{state[33m.[39mlayers[33m.[39mlength [33m!==[39m [35m1[39m [33m?[39m [32m's'[39m [33m:[39m [32m''[39m}[33m<[39m[33m/[39m[33mp[39m[33m>[39m
+ [90m 416 |[39m             [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+[31m[1m>[22m[39m[90m 417 |[39m             {selectedForFusion[33m.[39mlength [33m>[39m [35m0[39m [33m&&[39m (
+ [90m     |[39m                                [31m[1m^[22m[39m
+ [90m 418 |[39m               [33m<[39m[33mdiv[39m className[33m=[39m[32m"text-xs bg-purple-100 text-purple-700 px-2 py-1 rounded-full"[39m[33m>[39m
+ [90m 419 |[39m                 {selectedForFusion[33m.[39mlength} selected [36mfor[39m fusion
+ [90m 420 |[39m               [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m[0m {
+  digest: [32m'2736662854'[39m
+}
+ [32m[1m✓[22m[39m Compiled in 67ms
+ GET / [31m500[39m in 68ms[2m (compile: 3ms, render: 65ms)[22m
+Several Konva instances detected. It is not recommended to use multiple Konva instances in the same environment.
+ [33m[1m⚠[22m[39m Fast Refresh had to perform a full reload due to a runtime error.
+ GET / [32m200[39m in 403ms[2m (compile: 96ms, render: 307ms)[22m
+ [32m[1m✓[22m[39m Compiled in 62ms
+ [32m[1m✓[22m[39m Compiled in 61ms
+ [32m[1m✓[22m[39m Compiled in 31ms
+ [32m[1m✓[22m[39m Compiled in 119ms
+ [33m[1m⚠[22m[39m Fast Refresh had to perform a full reload due to a runtime error.
+ [32m[1m✓[22m[39m Compiled in 106ms
+Several Konva instances detected. It is not recommended to use multiple Konva instances in the same environment.
+ GET / [32m200[39m in 484ms[2m (compile: 166ms, render: 318ms)[22m
+ [32m[1m✓[22m[39m Compiled in 76ms
+ [32m[1m✓[22m[39m Compiled in 40ms
+ [32m[1m✓[22m[39m Compiled in 84ms
+ [32m[1m✓[22m[39m Compiled in 58ms
+ [32m[1m✓[22m[39m Compiled in 145ms
+ [32m[1m✓[22m[39m Compiled in 67ms
+ [32m[1m✓[22m[39m Compiled in 99ms
+ [32m[1m✓[22m[39m Compiled in 50ms
+ [32m[1m✓[22m[39m Compiled in 39ms
+ [32m[1m✓[22m[39m Compiled in 46ms
+ [32m[1m✓[22m[39m Compiled in 50ms
+Several Konva instances detected. It is not recommended to use multiple Konva instances in the same environment.
+ GET / [32m200[39m in 382ms[2m (compile: 68ms, render: 314ms)[22m
+ [32m[1m✓[22m[39m Compiled in 129ms
+ [32m[1m✓[22m[39m Compiled in 159ms
+ [32m[1m✓[22m[39m Compiled in 34ms

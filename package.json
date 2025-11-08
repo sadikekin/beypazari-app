@@ -1,0 +1,44 @@
+{
+  "name": "loopado",
+  "version": "0.0.0",
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "ultracite lint",
+    "format": "ultracite fix && knip --fix",
+    "test": "turbo test",
+    "analyze": "turbo analyze",
+    "bump-deps": "npx npm-check-updates --deep -u && pnpm install",
+    "bump-ui": "npx shadcn@latest add --all --overwrite -c packages/design-system",
+    "clean": "git clean -xdf node_modules",
+    "deep-clean": "turbo clean && git clean -xdf node_modules && rm -f pnpm-lock.yaml",
+    "knip": "knip --fix --allow-remove-files  --fix-type exports,types,files,dependencies",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.3.4",
+    "@turbo/gen": "^2.6.0",
+    "@types/node": "^24.10.0",
+    "husky": "^9.1.7",
+    "knip": "^5.68.0",
+    "turbo": "^2.6.0",
+    "typescript": "^5.9.3",
+    "ultracite": "^6.3.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "pnpm@10.20.0",
+  "dependencies": {},
+  "pnpm": {
+    "ignoredBuiltDependencies": [
+      "esbuild"
+    ],
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ],
+    "overrides": {
+      "ai": "5.0.8"
+    }
+  }
+}
